@@ -7,7 +7,7 @@ name = "kis-defter"
 version = "1.3.0"
 description = "Voice-first Telegram bookkeeping bot for Ethiopian micro-merchants, with a fine-tuned Amharic Whisper model"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Kidus Wondwesen Teshome" }]
 dependencies = [

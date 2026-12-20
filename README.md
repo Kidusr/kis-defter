@@ -8,7 +8,7 @@ Speech recognition uses a Whisper-small model I fine-tuned on Amharic, running o
 faster-whisper. The rest is deterministic: a rule-based parser and a SQLite ledger.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB)
+![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB)
 
 ## Why
 
@@ -222,7 +222,7 @@ per minute, so one machine of that size can serve a few hundred active shops.
 
 ## Running it
 
-Requires Python 3.9 or newer.
+Requires Python 3.10 or newer.
 
 ```bash
 git clone https://github.com/Kidusr/kis-defter.git
