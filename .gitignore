@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+.venv/
+venv/
+.env
+
+# Ledger databases (SQLite and its WAL files)
+*.db
+*.db-wal
+*.db-shm
+
+# Speech model and local recordings; the model is published as a release asset
+results/
+*.wav
+*.oga
+*.ogg
+*.mp3
+
+.DS_Store
+.idea/
+.vscode/
